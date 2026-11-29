@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="Set up the BrowseDark New Tab Redirect companion for Chrome.">
+  <title>New Tab Redirect · BrowseDark</title>
+  <link rel="canonical" href="https://browsedark.com/newtab/">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/BrowseDark-icon-512.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="wordmark" href="/">
+        <img src="/assets/BrowseDark-banner.png" alt="BrowseDark home" width="2172" height="724">
+      </a>
+      <a class="header-link" href="/help/">Help</a>
+    </div>
+  </header>
+  <main class="container help">
+    <h1>New Tab <em>Redirect.</em></h1>
+    <p class="intro">Open the website you choose whenever you create a new tab in Chrome.</p>
+    <p>New Tab Redirect is a separate companion extension for BrowseDark. The unpacked version is available for local installation from the BrowseDark project.</p>
+
+    <h2>Set up a redirect</h2>
+    <ol>
+      <li>Disable any other Chrome extension that replaces the New Tab page.</li>
+      <li>Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, and select <strong>Load unpacked</strong>. Choose the project’s <code>new-tab-redirect</code> folder.</li>
+      <li>Open a new tab and select <strong>Open settings</strong>, or right-click the companion’s toolbar icon and choose <strong>New Tab Redirect</strong>.</li>
+      <li>Enter an address beginning with <code>https://</code> or <code>http://</code> and select <strong>Save</strong>.</li>
+    </ol>
+    <p>The address is saved in your Chrome profile. Use <strong>Clear address</strong> to go back to the companion’s setup page, or disable the companion to restore Chrome’s default New Tab page.</p>
+
+    <h2>Using it with BrowseDark</h2>
+    <p>BrowseDark can darken the website that opens in your new tab. Chrome restricts access to pages at <code>chrome-extension://</code> addresses, including another extension’s options page.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="/assets/BrowseDark-icon-512.png" alt="" width="512" height="512">
+        <span>BrowseDark</span>
+      </div>
+      <p>An <a href="https://emukey.com/">EmuKey</a> product</p>
+    </div>
+  </footer>
+</body>
+</html>
