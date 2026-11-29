@@ -79,6 +79,62 @@ a:focus-visible,
   padding-block: clamp(4rem, 9vw, 8.5rem);
 }
 
+.donate {
+  flex: 1;
+  padding-block: clamp(4rem, 9vw, 8.5rem);
+}
+
+.uninstall {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  align-items: start;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+
+.uninstall h1 { font-size: clamp(2.65rem, 5vw, 5.25rem); }
+
+.feedback {
+  padding: clamp(1.1rem, 4vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.feedback fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.feedback legend { margin-bottom: .65rem; padding: 0; font-size: 1.3rem; font-weight: 700; }
+.feedback fieldset label { display: flex; align-items: baseline; gap: .65rem; padding-block: .43rem; }
+.feedback input[type="radio"] { flex: none; margin: 0; accent-color: var(--accent); }
+.feedback-details { display: block; margin: 1.35rem 0 .45rem; font-weight: 600; }
+.feedback-details span, .feedback p { color: var(--muted); font-weight: 400; }
+.feedback textarea {
+  display: block;
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid var(--border);
+  border-radius: .55rem;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+}
+.feedback p { font-size: .9rem; line-height: 1.5; }
+.feedback button {
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .55rem;
+  background: var(--accent);
+  color: var(--background);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.feedback :is(input, textarea, button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .status {
   display: inline-flex;
   align-items: center;

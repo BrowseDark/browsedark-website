@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="Tell us what could make BrowseDark better.">
+  <title>Uninstall feedback · BrowseDark</title>
+  <link rel="canonical" href="https://browsedark.com/uninstall/">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/BrowseDark-icon-512.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/uninstall/feedback.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="wordmark" href="/">
+        <img src="/assets/BrowseDark-banner.png" alt="BrowseDark home" width="2172" height="724">
+      </a>
+    </div>
+  </header>
+
+  <main class="container uninstall">
+    <div>
+      <h1>BrowseDark was <em>uninstalled.</em></h1>
+      <p class="intro">Thanks for giving it a try. If something got in your way, your feedback can help us fix it.</p>
+    </div>
+
+    <form id="feedback" class="feedback" action="https://github.com/BrowseDark/browsedark-website/issues/new" method="get" aria-describedby="feedback-note">
+      <input type="hidden" name="title" value="BrowseDark uninstall feedback">
+      <input type="hidden" name="body" value="">
+      <fieldset>
+        <legend>What made you uninstall?</legend>
+        <label><input type="radio" name="reason" value="A website looked wrong" required> A website looked wrong</label>
+        <label><input type="radio" name="reason" value="Automatic dark mode missed a site"> Automatic dark mode missed a site</label>
+        <label><input type="radio" name="reason" value="It darkened sites I wanted to leave alone"> It darkened sites I wanted to leave alone</label>
+        <label><input type="radio" name="reason" value="Browsing felt slower"> Browsing felt slower</label>
+        <label><input type="radio" name="reason" value="It stopped working"> It stopped working</label>
+        <label><input type="radio" name="reason" value="I had concerns about permissions"> I had concerns about permissions</label>
+        <label><input type="radio" name="reason" value="I switched extensions or no longer need dark mode"> I switched extensions or no longer need dark mode</label>
+        <label><input type="radio" name="reason" value="Something else"> Something else</label>
+      </fieldset>
+      <label class="feedback-details" for="details">Anything else you’d like us to know? <span>(optional)</span></label>
+      <textarea id="details" rows="3" maxlength="1000"></textarea>
+      <p id="feedback-note">This opens a draft GitHub issue. Posting requires a GitHub account and makes your feedback public.</p>
+      <button type="submit" disabled>Continue to GitHub</button>
+      <noscript><p><a href="https://github.com/BrowseDark/browsedark-website/issues/new">Open a GitHub issue</a></p></noscript>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="/assets/BrowseDark-icon-512.png" alt="" width="512" height="512">
+        <span>BrowseDark</span>
+      </div>
+      <p>An <a href="https://emukey.com/">EmuKey</a> product</p>
+    </div>
+  </footer>
+</body>
+</html>
