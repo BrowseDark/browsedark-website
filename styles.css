@@ -79,10 +79,19 @@ a:focus-visible,
   padding-block: clamp(4rem, 9vw, 8.5rem);
 }
 
-.donate {
+.donate, .help {
   flex: 1;
   padding-block: clamp(4rem, 9vw, 8.5rem);
 }
+
+.help {
+  max-width: 48rem;
+  line-height: 1.6;
+}
+
+.help h2 { margin-top: 2rem; }
+.help li + li { margin-top: .35rem; }
+.help a { color: var(--accent); }
 
 .uninstall {
   flex: 1;
