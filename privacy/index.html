@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="How the BrowseDark Chrome extension uses page content and stores your settings.">
+  <title>Privacy policy · BrowseDark</title>
+  <link rel="canonical" href="https://browsedark.com/privacy/">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/BrowseDark-icon-512.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="wordmark" href="/">
+        <img src="/assets/BrowseDark-banner.png" alt="BrowseDark home" width="2172" height="724">
+      </a>
+      <a class="header-link" href="/help/">Help</a>
+    </div>
+  </header>
+  <main class="container help">
+    <h1>Privacy <em>policy.</em></h1>
+    <p class="intro">This policy explains what the BrowseDark Chrome extension accesses and how it uses that information.</p>
+
+    <h2>Website access</h2>
+    <p>BrowseDark runs on HTTP and HTTPS pages so it can check their visible colors and adjust their appearance. It uses the page’s structure and styles locally in Chrome to do that. BrowseDark does not send page contents, form entries, or your browsing history to us.</p>
+
+    <h2>Settings stored in Chrome</h2>
+    <p>BrowseDark stores your global enabled setting and per-site on or off choices in local extension storage. Each site choice is keyed by hostname. BrowseDark does not sync these choices or send them to a server. Right-click the toolbar icon and choose <strong>Reset to automatic</strong> to delete the current site’s saved choice. Removing the extension clears its local storage from that Chrome profile.</p>
+
+    <h2>Stylesheet requests</h2>
+    <p>When BrowseDark cannot read a stylesheet already used by a page, it may request the stylesheet from its existing host so the extension can recolor it. Requests made by the extension’s cross-origin stylesheet loader omit credentials and the referrer. Same-site stylesheet requests can use the current site session. The stylesheet host receives the request and ordinary connection information, such as your IP address. BrowseDark has specific access to the stylesheet hosts used by PCPartPicker and Slashdot so it can read public CSS where the page itself cannot.</p>
+
+    <h2>Website visits and feedback</h2>
+    <p>Menu links open the BrowseDark website in Chrome. Chrome also opens the uninstall page after the extension is removed. If you choose to file feedback using the website, GitHub receives the draft information and posts it publicly only if you submit the issue there.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, use the contact link on our <a href="/help/">Help page</a>. Avoid posting personal details in a public issue.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="/assets/BrowseDark-icon-512.png" alt="" width="512" height="512">
+        <span>BrowseDark</span>
+      </div>
+      <p>An <a href="https://emukey.com/">EmuKey</a> product</p>
+    </div>
+  </footer>
+</body>
+</html>
