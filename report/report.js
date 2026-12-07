@@ -29,7 +29,7 @@ form.addEventListener('submit', async event => {
     })
     if (!response.ok) throw new Error(String(response.status))
     form.reset()
-    status.textContent = 'Thanks, we’ll take a look.'
+    status.textContent = 'Thanks! We check reports every day, and fixes arrive in BrowseDark updates.'
   } catch {
     status.textContent = 'Couldn’t send the report. Check your connection and try again, or email support@browsedark.com.'
   }
