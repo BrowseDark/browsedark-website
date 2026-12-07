@@ -3,44 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d13">
+  <meta name="theme-color" content="#080d13" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f7f9" media="(prefers-color-scheme: light)">
   <meta name="description" content="Learn how to use BrowseDark and report a site that looks wrong.">
   <title>Help · BrowseDark</title>
   <link rel="canonical" href="https://browsedark.com/help/">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/BrowseDark-icon-512.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/icon-64.png">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/theme.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-content">
-      <a class="wordmark" href="/">
-        <img src="/assets/BrowseDark-banner.png" alt="BrowseDark home" width="2172" height="724">
-      </a>
+      <a class="wordmark" href="/"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>Browse<em>Dark</em></span></a>
+      <nav class="site-nav" aria-label="Main"><a href="/#features">Features</a><a href="/help/" aria-current="page">Help</a><a href="/report/">Report a site</a></nav>
+      <div class="theme-switch" role="group" aria-label="Color theme">
+        <button type="button" data-theme-set="system" aria-pressed="false" aria-label="Match my system" title="Match my system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+        <button type="button" data-theme-set="light" aria-pressed="false" aria-label="Light" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg></button>
+      </div>
     </div>
   </header>
   <main class="container help">
     <h1>BrowseDark <em>help.</em></h1>
     <p class="intro">BrowseDark automatically darkens bright pages and aims to preserve a site’s own dark theme.</p>
 
-    <h2>Use the toolbar</h2>
+    <h2>Use the toolbar panel</h2>
     <ul>
-      <li>Click the BrowseDark icon to see whether the current site is darkened and to switch it on or off.</li>
-      <li>Right-click and select <strong>Reset to automatic</strong> to clear that site’s saved choice.</li>
-      <li>Uncheck <strong>BrowseDark enabled</strong> in the right-click menu to pause darkening everywhere.</li>
+      <li>Click the BrowseDark icon to open its panel. For the site you’re on, choose <strong>Auto</strong> (BrowseDark decides), <strong>Always dark</strong>, or <strong>Original</strong>.</li>
+      <li>Use <strong>Everywhere On</strong> or <strong>Off</strong> at the top of the panel to resume or pause darkening on every site.</li>
+      <li>Move the <strong>Brightness</strong>, <strong>Contrast</strong>, <strong>Sepia</strong> and <strong>Grayscale</strong> sliders to adjust how all darkened sites look.</li>
+      <li>Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> to switch darkening for the current site. You can change the shortcut at <code>chrome://extensions/shortcuts</code>.</li>
+      <li>The toolbar icon turns gray when BrowseDark isn’t darkening the page you’re on.</li>
+      <li>Right-click the icon and select <strong>Reset to automatic</strong> to clear that site’s saved choice.</li>
+    </ul>
+    <figure class="help-figure">
+      <img class="shot panel for-dark" src="/assets/shots/panel-dark.webp" alt="The BrowseDark toolbar panel in dark mode." width="518" height="627" loading="lazy">
+      <img class="shot panel for-light" src="/assets/shots/panel-light.webp" alt="The BrowseDark toolbar panel in light mode." width="518" height="627" loading="lazy">
+    </figure>
+
+    <h2>Change your settings</h2>
+    <ul>
+      <li>Select <strong>All settings</strong> in the panel, or right-click the icon and select <strong>Settings</strong>.</li>
+      <li><strong>Which pages</strong> chooses between only bright pages (recommended) and every page without its own dark theme.</li>
+      <li><strong>When</strong> darkens pages all the time, when your system is in dark mode, or during the hours you choose.</li>
+      <li><strong>Your sites</strong> lists the sites you set to Always dark or Original. <strong>Remove all</strong> returns them all to Auto.</li>
+      <li>When Chrome sync is on, your settings and site choices follow you to your other computers. To keep them on one computer, turn off sync under <strong>Advanced</strong>.</li>
+      <li><strong>About</strong>, <strong>Donate</strong> and <strong>Help</strong> are at the bottom of Settings.</li>
     </ul>
 
     <h2>When a site looks wrong</h2>
-    <p>Reload tabs that were open before installation or an extension update. If a site is still too bright or hard to read, use the toolbar to switch darkening on or restore the original page.</p>
+    <p>Reload tabs that were open before installation or an extension update. If a site is still too bright or hard to read, open the panel and choose <strong>Always dark</strong> or <strong>Original</strong> for it.</p>
     <p>To tell us about it, click the BrowseDark icon on that page and choose <strong>Report a problem with this site</strong>. You can also use the <a href="/report/">report form</a>. We check reports every day, and fixes arrive in BrowseDark updates.</p>
     <p>For anything else, email <a href="mailto:support@browsedark.com">support@browsedark.com</a>.</p>
     <p><a href="/privacy/">Privacy policy</a></p>
   </main>
   <footer class="site-footer">
     <div class="container footer-content">
-      <div class="footer-brand">
-        <img src="/assets/BrowseDark-icon-512.png" alt="" width="512" height="512">
-        <span>BrowseDark</span>
-      </div>
+      <div class="footer-brand"><img src="/assets/icon-64.png" alt="" width="64" height="64"><span>BrowseDark</span></div>
+      <nav class="footer-nav" aria-label="Site"><a href="/about/">About</a><a href="/donate/">Donate</a><a href="/help/" aria-current="page">Help</a><a href="/privacy/">Privacy</a><a href="/report/">Report a site</a><a href="mailto:support@browsedark.com">support@browsedark.com</a></nav>
       <p>An <a href="https://emukey.com/">EmuKey</a> product</p>
     </div>
   </footer>
