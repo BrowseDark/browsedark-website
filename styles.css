@@ -347,7 +347,7 @@ kbd {
 .help { max-width: 48rem; line-height: 1.65; }
 .help h2 { margin-top: 2.25rem; }
 .help li + li { margin-top: .4rem; }
-.help a { color: var(--accent-strong); }
+.help a:not(.button) { color: var(--accent-strong); }
 .help .shot { margin: 1rem 0; }
 .help-figure { margin: 1.5rem 0; }
 
