@@ -377,3 +377,6 @@ h1 em {
 .feedback .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .feedback #report-status:empty { display: none; }
 #report .feedback-details:first-child { margin-top: 0; }
+
+.report-promo { font-size: 1rem; }
+.report-promo a { color: var(--accent); font-weight: 600; white-space: nowrap; }
