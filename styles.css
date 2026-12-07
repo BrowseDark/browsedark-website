@@ -363,3 +363,17 @@ h1 em {
   .hero { padding-block: 2.75rem; }
   h1 { font-size: clamp(2.7rem, 12vw, 3.4rem); }
 }
+
+.feedback input[type="url"] {
+  display: block;
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid var(--border);
+  border-radius: .55rem;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+}
+.feedback .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.feedback #report-status:empty { display: none; }
+#report .feedback-details:first-child { margin-top: 0; }

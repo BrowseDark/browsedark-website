@@ -24,20 +24,24 @@
     <p class="intro">This policy explains what the BrowseDark Chrome extension accesses and how it uses that information.</p>
 
     <h2>Website access</h2>
-    <p>BrowseDark runs on HTTP and HTTPS pages so it can check their visible colors and adjust their appearance. It uses the page’s structure and styles locally in Chrome to do that. BrowseDark does not send page contents, form entries, or your browsing history to us.</p>
-    <p>BrowseDark uses Chrome’s Tabs permission to read the current tab’s address and show a tooltip on protected pages such as the Chrome Web Store. Chrome labels this permission “Read your browsing history.” BrowseDark does not read Chrome’s history database, save tab addresses, or send them to us.</p>
+    <p>BrowseDark runs on HTTP and HTTPS pages so it can check their visible colors and adjust their appearance. It uses the page’s structure and styles locally in Chrome to do that. BrowseDark does not send page contents, form entries, or your browsing history to us. The only exception is a page you choose to report, described below.</p>
+    <p>BrowseDark uses Chrome’s Tabs permission to read the current tab’s address and show a tooltip on protected pages such as the Chrome Web Store. Chrome labels this permission “Read your browsing history.” BrowseDark does not read Chrome’s history database or save tab addresses, and sends a tab’s address to us only when you report that page.</p>
 
     <h2>Settings stored in Chrome</h2>
-    <p>BrowseDark stores your global enabled setting, your per-site on or off choices, and the options you choose on its Settings page (such as the schedule, brightness, contrast, and colors) in local extension storage. Each site choice is keyed by hostname. When Chrome sync is on for your profile, Chrome’s own extension sync storage carries these choices to your other computers signed in to the same profile; turn off sync in BrowseDark’s Settings (Advanced) to keep them on one computer. BrowseDark never sends them to us or to any other server. Right-click the toolbar icon and choose <strong>Reset to automatic</strong> to delete the current site’s saved choice. Removing the extension clears its local storage from that Chrome profile.</p>
+    <p>BrowseDark stores your global enabled setting, your per-site on or off choices, and the options you choose on its Settings page (such as the schedule, brightness, contrast, and colors) in local extension storage. Each site choice is keyed by hostname. When Chrome sync is on for your profile, Chrome’s own extension sync storage carries these choices to your other computers signed in to the same profile; turn off sync in BrowseDark’s Settings (Advanced) to keep them on one computer. BrowseDark sends them to us only as part of a report you choose to send, and never to any other server. Right-click the toolbar icon and choose <strong>Reset to automatic</strong> to delete the current site’s saved choice. Removing the extension clears its local storage from that Chrome profile.</p>
 
     <h2>Stylesheet requests</h2>
     <p>When BrowseDark cannot read a stylesheet already used by a page, it may request the stylesheet from its existing host so the extension can recolor it. Requests made by the extension’s cross-origin stylesheet loader omit credentials and the referrer. The stylesheet host receives the request and ordinary connection information, such as your IP address. BrowseDark has specific access to 14 stylesheet hosts used by PCPartPicker, Slashdot, Expedia, iDNES, myQNAPcloud, Ably documentation, Overblog, Sky, Rakuten Securities, MySQL, YesStyle, Amazon Web Services China, GhanaWeb, and PIXNET so it can read public CSS where the page itself cannot.</p>
+
+    <h2>Site problem reports</h2>
+    <p>Nothing is sent unless you ask. When you click <strong>Report a problem with this site</strong> in the BrowseDark toolbar, BrowseDark sends us that page’s address without anything after ? or #, the BrowseDark and Chrome versions, Chrome’s interface language, whether BrowseDark was darkening the page, your choice for that site, and your BrowseDark settings that shape how pages look (such as brightness, contrast, and the schedule). The <a href="/report/">report form</a> on this website sends the page address you enter, again without anything after ? or #, and the note you type.</p>
+    <p>Reports go through a service we run on Cloudflare, which sees your IP address in order to deliver the request and to limit how many reports one address can send. We don’t store your IP address. Each report is saved as an entry in a private GitHub repository that only BrowseDark’s team can see, and we use it only to fix how BrowseDark shows that site. Reports contain no name, email address, or account. To ask us to delete a report, email <a href="mailto:support@browsedark.com">support@browsedark.com</a> with the page address.</p>
 
     <h2>Website visits and feedback</h2>
     <p>Menu links open the BrowseDark website in Chrome. Chrome also opens the uninstall page after the extension is removed. If you choose to file feedback using the website, GitHub receives the draft information and posts it publicly only if you submit the issue there.</p>
 
     <h2>Contact</h2>
-    <p>For privacy questions, use the contact link on our <a href="/help/">Help page</a>. Avoid posting personal details in a public issue.</p>
+    <p>For privacy questions, email <a href="mailto:support@browsedark.com">support@browsedark.com</a>. Avoid posting personal details in a public issue.</p>
   </main>
   <footer class="site-footer">
     <div class="container footer-content">
