@@ -1,5 +1,5 @@
 // Set to the report Worker's address when it is deployed.
-const reportUrl = 'https://report.browsedark.com/v1/site'
+const reportUrl = 'https://browsedark-report.browsedark.workers.dev/v1/site'
 
 const form = document.querySelector('#report')
 const button = form.querySelector('button[type="submit"]')
