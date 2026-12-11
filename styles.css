@@ -447,3 +447,4 @@ kbd {
 }
 @media (max-width: 28rem) { .header-cta { padding: .4rem .7rem; font-size: .8rem; } }
 @media (max-width: 40rem) { .header-cta { display: none; } }
+.cws-badge { display: inline-block; line-height: 0; }
