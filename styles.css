@@ -446,3 +446,4 @@ kbd {
   .site-nav { display: flex; order: 3; width: 100%; gap: 1.1rem; padding-bottom: .4rem; }
 }
 @media (max-width: 28rem) { .header-cta { padding: .4rem .7rem; font-size: .8rem; } }
+@media (max-width: 40rem) { .header-cta { display: none; } }
