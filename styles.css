@@ -433,7 +433,7 @@ kbd {
 }
 
 /* Site review fixes 2026-12-11 */
-.skip-link { position: absolute; left: -9999px; top: .5rem; z-index: 20; padding: .5rem .9rem; border-radius: .5rem; background: var(--accent-strong); color: var(--bg, #080d13); font-weight: 700; }
+.skip-link { position: absolute; left: -9999px; top: .5rem; z-index: 20; padding: .5rem .9rem; border-radius: .5rem; background: var(--accent); color: var(--on-accent); font-weight: 700; }
 .skip-link:focus { left: .5rem; }
 .header-cta { padding: .45rem .9rem; font-size: .9rem; margin: 0; }
 .trust-line { margin: 1.1rem 0 0; font-weight: 600; color: var(--text); }
